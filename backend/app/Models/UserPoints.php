@@ -19,7 +19,8 @@ class UserPoints extends Model
         return $this->belongsTo(User::class);
     }
 
-    public function transactions(): HasMany
+
+     public function transactions(): HasMany
     {
         return $this->hasMany(PointsTransaction::class, 'user_id', 'user_id');
     }
