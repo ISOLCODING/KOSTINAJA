@@ -10,13 +10,14 @@ use Spatie\MediaLibrary\HasMedia;
 use Spatie\MediaLibrary\InteractsWithMedia;
 use Spatie\Activitylog\Traits\LogsActivity;
 use Spatie\Activitylog\LogOptions;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Kost extends Model implements HasMedia
 {
-    use SoftDeletes, HasSlug, InteractsWithMedia, LogsActivity;
+    use SoftDeletes, HasSlug, InteractsWithMedia, LogsActivity, HasFactory;
 
     protected $table = 'kost';
 
